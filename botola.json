@@ -1,6 +1,6 @@
 {
  "season": "2026-2027",
- "update": "2026-11-08",
+ "update": "2026-11-27",
  "source": "https://www.fotmob.com/leagues/530/table",
  "rows": [
   {
@@ -136,6 +136,17 @@
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/320835.png"
   },
   {
+   "n": "US Amal Tiznit",
+   "p": 8,
+   "w": 2,
+   "d": 2,
+   "l": 4,
+   "gf": 9,
+   "ga": 13,
+   "pts": 8,
+   "b": "https://images.fotmob.com/image_resources/logo/teamlogo/1899432.png"
+  },
+  {
    "n": "RS Berkane",
    "p": 6,
    "w": 1,
@@ -147,25 +158,14 @@
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/316652.png"
   },
   {
-   "n": "US Amal Tiznit",
-   "p": 7,
-   "w": 2,
-   "d": 1,
-   "l": 4,
-   "gf": 8,
-   "ga": 12,
-   "pts": 7,
-   "b": "https://images.fotmob.com/image_resources/logo/teamlogo/1899432.png"
-  },
-  {
    "n": "MAT Tetouan",
-   "p": 7,
+   "p": 8,
    "w": 0,
-   "d": 3,
+   "d": 4,
    "l": 4,
-   "gf": 2,
-   "ga": 10,
-   "pts": 3,
+   "gf": 3,
+   "ga": 11,
+   "pts": 4,
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102044.png"
   },
   {
