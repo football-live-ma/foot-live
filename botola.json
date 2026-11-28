@@ -1,8 +1,19 @@
 {
  "season": "2026-2027",
- "update": "2026-11-27",
+ "update": "2026-11-28",
  "source": "https://www.fotmob.com/leagues/530/table",
  "rows": [
+  {
+   "n": "CODM Meknès",
+   "p": 8,
+   "w": 5,
+   "d": 2,
+   "l": 1,
+   "gf": 11,
+   "ga": 4,
+   "pts": 17,
+   "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102032.png"
+  },
   {
    "n": "KACM",
    "p": 7,
@@ -13,17 +24,6 @@
    "ga": 6,
    "pts": 16,
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102042.png"
-  },
-  {
-   "n": "CODM Meknès",
-   "p": 7,
-   "w": 4,
-   "d": 2,
-   "l": 1,
-   "gf": 10,
-   "ga": 4,
-   "pts": 14,
-   "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102032.png"
   },
   {
    "n": "Raja Casablanca",
@@ -170,12 +170,12 @@
   },
   {
    "n": "Renaissance Club Zemamra",
-   "p": 7,
+   "p": 8,
    "w": 0,
    "d": 2,
-   "l": 5,
+   "l": 6,
    "gf": 6,
-   "ga": 13,
+   "ga": 14,
    "pts": 2,
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/950070.png"
   }
