@@ -1,6 +1,6 @@
 {
  "season": "2026-2027",
- "update": "2026-11-28",
+ "update": "2026-11-29",
  "source": "https://www.fotmob.com/leagues/530/table",
  "rows": [
   {
@@ -16,13 +16,13 @@
   },
   {
    "n": "KACM",
-   "p": 7,
+   "p": 8,
    "w": 5,
-   "d": 1,
+   "d": 2,
    "l": 1,
    "gf": 10,
    "ga": 6,
-   "pts": 16,
+   "pts": 17,
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102042.png"
   },
   {
@@ -103,6 +103,17 @@
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102037.png"
   },
   {
+   "n": "Union Touarga Sport",
+   "p": 8,
+   "w": 2,
+   "d": 3,
+   "l": 3,
+   "gf": 4,
+   "ga": 6,
+   "pts": 9,
+   "b": "https://images.fotmob.com/image_resources/logo/teamlogo/320835.png"
+  },
+  {
    "n": "FUS Rabat",
    "p": 7,
    "w": 2,
@@ -123,17 +134,6 @@
    "ga": 16,
    "pts": 8,
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102033.png"
-  },
-  {
-   "n": "Union Touarga Sport",
-   "p": 7,
-   "w": 2,
-   "d": 2,
-   "l": 3,
-   "gf": 4,
-   "ga": 6,
-   "pts": 8,
-   "b": "https://images.fotmob.com/image_resources/logo/teamlogo/320835.png"
   },
   {
    "n": "US Amal Tiznit",
