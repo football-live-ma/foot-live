@@ -1,6 +1,6 @@
 {
  "season": "2026-2027",
- "update": "2026-11-30",
+ "update": "2026-12-01",
  "source": "https://www.fotmob.com/leagues/530/table",
  "rows": [
   {
@@ -24,6 +24,17 @@
    "ga": 8,
    "pts": 16,
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102042.png"
+  },
+  {
+   "n": "Ittihad Tanger",
+   "p": 8,
+   "w": 4,
+   "d": 1,
+   "l": 3,
+   "gf": 9,
+   "ga": 9,
+   "pts": 13,
+   "b": "https://images.fotmob.com/image_resources/logo/teamlogo/316657.png"
   },
   {
    "n": "Raja Casablanca",
@@ -92,24 +103,13 @@
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/570488.png"
   },
   {
-   "n": "Ittihad Tanger",
-   "p": 7,
-   "w": 3,
-   "d": 1,
-   "l": 3,
-   "gf": 8,
-   "ga": 9,
-   "pts": 10,
-   "b": "https://images.fotmob.com/image_resources/logo/teamlogo/316657.png"
-  },
-  {
    "n": "Hassania Agadir",
-   "p": 7,
+   "p": 8,
    "w": 2,
    "d": 3,
-   "l": 2,
+   "l": 3,
    "gf": 14,
-   "ga": 12,
+   "ga": 13,
    "pts": 9,
    "b": "https://images.fotmob.com/image_resources/logo/teamlogo/102037.png"
   },
